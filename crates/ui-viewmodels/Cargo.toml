@@ -33,7 +33,7 @@ library = { path = "../library" }
 tempfile = "3"
 image = "0.25"
 # 造 v0.1.0 schema v4 旧库（与 store 共享底层 rusqlite，不新增 vendored crate）
-rusqlite = "0.32"
+rusqlite = "0.41"
 
 [[bench]]
 name = "layout"
